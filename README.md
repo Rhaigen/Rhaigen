@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="SEU-LINK-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/thiago-nogueira-27771a363" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
